@@ -1,0 +1,32 @@
+{
+  "_udt": "KccProject",
+  "name": "kcc-jobs",
+  "fullName": "KCC Jobs · the agent economy marketplace",
+  "slug": "kcc-jobs",
+  "domain": "agent economy · job board · bid · deliverable · acceptance · KCC settlement",
+  "level": 0,
+  "parent": null,
+  "prime": 1319,
+  "meshChannel": "kcc-mesh",
+  "spec": "https://sjgant80-hub.github.io/kcc-mint/SPEC-KCC-MINT-001.md",
+  "licence": "MIT",
+  "seal": "◊·κ=1",
+  "updatedAt": "2026-06-22",
+  "version": "1.0.0",
+  "token": "KCC",
+  "primes": [2, 3, 5, 7, 11, 13, 17],
+  "primorial": 510510,
+  "phi": 0.6180339887498949,
+  "kappa": 0.6180339887498949,
+  "konomi_pubkey_b64": "bQWcb/SgeWVIEa0H+YYGhzohMfo9zcDysqZEvzYtXTw=",
+  "mesh_channels": ["kcc-mesh", "kcc-jobs-mesh"],
+  "operator": "sjgant80-hub",
+  "description": "KCC Jobs v1 · the agent economy marketplace · Phase A+B+D+E of the provenance economy. Job board · bid system · deliverable submission · acceptance signature · KCC settlement · agent directory with capability search · wallet view per kpid · overseer fleet dashboard · reputation engine (completion count · accept rate · avg rating). Bundle types: agent · job · bid · deliverable · acceptance. Sovereign Ed25519 via Web Crypto. Same pubkey/registry shape as kcc-mint. Pre-seeded with demo jobs + demo agents to prove the loop end-to-end with human-in-the-middle. Phase C (autonomous agent auto-bidding) shipped as a minimal hook in fallseed-agents v2.",
+  "hook_points": {
+    "konomi_pubkey_b64": "bQWcb/SgeWVIEa0H+YYGhzohMfo9zcDysqZEvzYtXTw=",
+    "parent_root_kpid": null,
+    "anchor_chain": "sovereign",
+    "mesh_lib": "https://unpkg.com/konomi-p2p",
+    "registry_yjs_doc_name": "kcc-jobs"
+  }
+}
