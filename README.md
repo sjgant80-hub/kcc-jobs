@@ -99,6 +99,6 @@ MIT. See `LICENSE`.
 
 ## Built by
 
-Simon Gant · part of the AI Native Solutions estate · ◊·κ=1 · prime 1319
+Simon Gant · part of the AI Native Solutions estate
 
 Honours prior canonical: Thomas Frumkin's [KonomiStandard](https://github.com/teslasolar/KonomiStandard) (UDT) + [kp2p](https://github.com/teslasolar/kp2p) (mesh). Pending Thomas's root attestation per [KCC-MINT-001](https://sjgant80-hub.github.io/kcc-mint/SPEC-KCC-MINT-001.md).
